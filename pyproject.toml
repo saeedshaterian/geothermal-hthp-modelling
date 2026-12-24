@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geothermal-hthp-modelling"
+version = "0.1.0"
+description = "Geothermal heat recovery and industrial high-temperature heat pump modelling"
+readme = "README.md"
+requires-python = ">=3.12"
+
+authors = [
+    {name = "Saeed Shaterian Bidgoli"}
+]
+
+keywords = [
+    "geothermal-energy",
+    "high-temperature-heat-pumps",
+    "thermodynamics",
+    "heat-transfer",
+    "reservoir-engineering",
+    "energy-systems",
+    "numerical-modelling",
+]
+
+dependencies = [
+    "CoolProp",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "pint",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["geothermal_hthp*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers --strict-config"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.coverage.run]
+source = ["geothermal_hthp"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true
+precision = 2

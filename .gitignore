@@ -1,0 +1,75 @@
+# Private research assets
+/private/
+
+# Python environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and quality control
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+coverage.json
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary and compressed files
+*.tmp
+*.bak
+*.log
+*.zip
+*.7z
+*.rar
+
+# Local process simulation files
+*.apw
+*.apwz
+*.bkp
+*.hsc
+*.flwb
+*.cas
+*.cas.h5
+*.dat.h5
+*.mph
+
+# Local generated results
+/outputs/
+/reports/
+
+# Local data
+/data/raw/
+/data/private/

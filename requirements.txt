@@ -1,0 +1,14 @@
+# Scientific computing
+numpy
+scipy
+pandas
+matplotlib
+
+# Thermophysical properties and physical units
+CoolProp
+pint
+
+# Testing and code quality
+pytest
+pytest-cov
+ruff
