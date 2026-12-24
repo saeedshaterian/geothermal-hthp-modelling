@@ -63,3 +63,20 @@ jobs:
 
       - name: Check Python source quality
         run: python -m ruff check src tests scripts
+
+      - name: Generate saturation-property dataset
+        run: python -I scripts/generate_saturation_dataset.py
+
+      - name: Verify Clapeyron numerical consistency
+        run: python -I scripts/verify_clapeyron.py
+
+      - name: Analyse numerical grid convergence
+        run: python -I scripts/analyse_grid_convergence.py
+
+      - name: Generate scientific figures
+        env:
+          MPLBACKEND: Agg
+        run: python -I scripts/generate_thermodynamic_figures.py
+
+      - name: Verify generated scientific outputs
+        run: python -I scripts/verify_scientific_outputs.py

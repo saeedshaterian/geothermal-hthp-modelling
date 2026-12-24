@@ -161,50 +161,77 @@ transcritical cycle configurations.
 
 ## Current implementation
 
-The current development stage provides:
+The thermodynamic foundation of the project is implemented.
 
-- A Python research package with a modular source structure.
-- Thermodynamic property calculations using CoolProp.
-- A public scientific environment verification script.
-- Forty automated thermodynamic property tests.
-- A dependency snapshot for the Windows Python 3.12 environment.
+The current research package provides:
+
+- A reusable saturation-property interface based on CoolProp.
+- Saturation datasets for three candidate refrigerants.
+- Numerical verification of the Clapeyron relation.
+- Three-point and five-point finite-difference derivatives.
+- Temperature-step convergence and signed-error analysis.
+- Automated generation of six scientific figures.
+- 122 automated thermodynamic property tests.
+- A recorded Windows Python 3.12 dependency environment.
 
 The heat pump cycle, geothermal reservoir coupling, heat exchanger
-models and economic assessment remain under development.
+models, exergy analysis and economic assessment remain under
+development.
 
 ## Scientific verification
 
-The initial test suite covers the following properties and
-physical relationships.
+The saturation-property study covers R1233zd(E), R1336mzz(Z)
+and R245fa between 30 and 140 degrees Celsius.
 
-| Verification category | Test cases |
+| Verification activity | Scope |
 |---|---:|
-| Water reference properties | 4 |
-| Critical temperatures | 6 |
-| Critical pressures | 6 |
-| Critical and triple point ordering | 6 |
-| Water state reconstruction | 4 |
-| Refrigerant state reconstruction | 3 |
-| Saturation pressure behaviour | 3 |
-| Enthalpy of vaporisation | 3 |
-| Subcritical condensation screening | 3 |
-| Critical temperature limitations | 2 |
-| Total | 40 |
+| Saturation states | 333 |
+| Clapeyron derivative comparisons | 321 |
+| Numerical grid convergence comparisons | 3,708 |
+| Statistical convergence groups | 36 |
+| Observed convergence orders | 30 |
+| Automated thermodynamic tests | 122 |
+| Scientific figures | 6 |
 
-The tests assess numerical consistency, physical ordering and
-selected reference ranges.
+The five-point derivative approximation produces a maximum
+relative discrepancy of approximately 5.10e-8 against the
+Clapeyron relation on the one-kelvin temperature grid.
 
-Independent experimental validation of the heat pump cycle
-will be addressed after the corresponding models are implemented.
+The convergence study confirms second-order behaviour for
+the three-point method and approximately fourth-order
+behaviour for the five-point method over most tested step sizes.
+
+At the smallest temperature step, the observed convergence
+order of the five-point method decreases. This behaviour is
+consistent with increasing floating-point cancellation effects.
+
+These results establish numerical and thermodynamic consistency
+within the selected property model. They do not constitute
+independent experimental validation.
+
+The detailed methodology is described in the
+[thermodynamic verification report](docs/thermodynamic_verification.md).
+
+### Selected scientific results
+
+![Saturation pressure](figures/thermodynamics/figure_01_saturation_pressure.png)
+
+![Numerical grid convergence](figures/thermodynamics/figure_05_grid_convergence.png)
+
+The complete set of six figures is available in
+[the scientific figure directory](figures/thermodynamics).
 
 ## Repository structure
 
 | Directory | Purpose |
 |---|---|
 | src/geothermal_hthp | Scientific Python package |
-| tests/unit | Automated property tests |
-| scripts | Public verification utilities |
+| tests/unit | Automated thermodynamic tests |
+| scripts | Public scientific reproduction utilities |
+| docs | Scientific methodology and documentation |
 | docs/development | Development history |
+| figures/thermodynamics | Reviewed scientific figures |
+| outputs/thermodynamics | Locally generated numerical results |
 
 ## Installation
 
@@ -226,16 +253,36 @@ is available through requirements.txt.
 
 ## Running the verification
 
-From an activated environment, run the following commands
-from the repository root.
+From an activated Python environment, install the research package:
 
-    python scripts/verify_environment.py
+    python -m pip install --no-deps .
+
+Run the automated verification:
+
+    python -I scripts/verify_environment.py
     python -m pytest -v
     python -m ruff check src tests scripts
 
-The public verification script reports the computing environment,
-water properties, working fluid critical properties and a
-thermodynamic state reconstruction example.
+Reproduce the thermodynamic datasets and scientific figures
+in the following order:
+
+    python -I scripts/generate_saturation_dataset.py
+    python -I scripts/verify_clapeyron.py
+    python -I scripts/analyse_grid_convergence.py
+    python -I scripts/generate_thermodynamic_figures.py
+
+The scripts generate their numerical and graphical results
+under `outputs/thermodynamics`.
+
+The reviewed figures distributed with the repository are
+stored separately under `figures/thermodynamics`.
+
+Existing generated files are protected against unintended
+replacement. Use fresh output directories when comparing
+different computing environments or property model versions.
+
+The public workflow reproduces eight numerical datasets and
+six scientific figures without access to historical private files.
 
 ## Reproducibility
 
@@ -257,7 +304,7 @@ verification.
 
 ## Planned development
 
-1. Thermodynamic state definitions and property interfaces.
+1. Thermodynamic state definitions and property interfaces (completed).
 2. Single-stage vapour compression cycle modelling.
 3. Working fluid selection and temperature-lift sensitivity.
 4. Geothermal flow and hydraulic resistance modelling.

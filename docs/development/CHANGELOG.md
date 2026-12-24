@@ -34,3 +34,32 @@
 - Distinguished preliminary numerical verification from
   experimental model validation.
 - Documented the current implementation and planned research stages.
+
+### Saturation-property modelling and numerical verification
+
+- Implemented a reusable saturation-property interface for three
+  candidate high-temperature heat pump refrigerants.
+- Generated 333 saturation states between 30 and 140 degrees Celsius.
+- Verified 321 saturation-pressure derivatives against the
+  Clapeyron relation.
+- Completed 3,708 finite-difference convergence comparisons.
+- Evaluated 36 statistical groups and 30 observed convergence orders.
+- Expanded the automated thermodynamic test suite from 40 to 122 cases.
+
+### Public scientific reproduction
+
+- Added public saturation-property, Clapeyron verification,
+  numerical convergence and scientific figure generation scripts.
+- Reproduced eight numerical datasets without historical private inputs.
+- Generated and reviewed six scientific figures in PNG and SVG formats.
+- Verified deterministic execution in the reference environment.
+- Preserved the distinction between numerical verification and
+  independent experimental validation.
+
+### Scientific documentation
+
+- Updated the README with the implemented research methodology.
+- Added a detailed thermodynamic verification report.
+- Documented numerical convergence, preliminary refrigerant
+  screening and modelling limitations.
+- Included the reviewed scientific figures in the public repository.
