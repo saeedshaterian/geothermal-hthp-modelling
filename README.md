@@ -1,6 +1,13 @@
 
 # Geothermal Heat Recovery and Industrial High-Temperature Heat Pump Modelling
 
+[![Scientific verification](https://github.com/saeedshaterian/geothermal-hthp-modelling/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/saeedshaterian/geothermal-hthp-modelling/actions/workflows/ci.yml)
+[![Release](docs/badges/release.svg)](https://github.com/saeedshaterian/geothermal-hthp-modelling/releases/latest)
+[![Python](docs/badges/python.svg)](https://www.python.org/)
+[![CoolProp](docs/badges/coolprop.svg)](https://coolprop.org/)
+[![Tests](docs/badges/tests.svg)](https://github.com/saeedshaterian/geothermal-hthp-modelling/tree/v0.2.0/tests)
+
+
 **Saeed Shaterian Bidgoli**
 
 Petroleum Engineering | Computational Energy Systems Engineering
