@@ -1,6 +1,24 @@
 # Development history
 
-## Unreleased - 0.1.0
+## Unreleased - 0.2.0
+
+### Heat pump modelling
+
+- Modelled single-stage vapour compression for R1233zd(E), R1336mzz(Z) and R245fa.
+- Added discharge phase boundaries, configurable thermal approaches, batch calculations and matched comparisons.
+- Distinguished compressor electrical input from shaft power and excluded auxiliary loads from electrical COP.
+
+### Verification and examples
+
+- Preserved default screening decisions across 148,176 cycles after correcting custom approach propagation.
+- Rejected mixed operating conditions and omitted relative Celsius differences.
+- Added three runnable examples, five technical reports and figures 07–21.
+- Recorded 1,047 passing tests and 95.93% combined coverage for seven heat pump modules on Windows.
+- Extended continuous integration to exercise all three examples.
+
+The screening results do not establish equipment feasibility or experimental accuracy.
+
+## 0.1.0 development baseline
 
 ### Research infrastructure
 

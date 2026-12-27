@@ -58,11 +58,11 @@ jobs:
       - name: Verify scientific environment
         run: python -I scripts/verify_environment.py
 
-      - name: Run thermodynamic tests
+      - name: Run unit and integration tests
         run: python -m pytest -v --tb=short tests
 
       - name: Check Python source quality
-        run: python -m ruff check src tests scripts
+        run: python -m ruff check src tests scripts examples
 
       - name: Generate saturation-property dataset
         run: python -I scripts/generate_saturation_dataset.py
@@ -80,3 +80,16 @@ jobs:
 
       - name: Verify generated scientific outputs
         run: python -I scripts/verify_scientific_outputs.py
+
+      - name: Check installed heat pump model
+        run: |
+          python -I -c "from importlib.metadata import version; from geothermal_hthp.heat_pumps.cycle import CycleDesign, solve_cycle; assert version('geothermal-hthp-modelling') == '0.2.0'; assert abs(solve_cycle(CycleDesign())['COP_electric'] - 3.414939032) < 1e-6"
+
+      - name: Compare refrigerants
+        run: python -I examples/compare_refrigerants.py
+
+      - name: Export sampled grid
+        run: python -I examples/parametric_study.py --csv hp-example.csv
+
+      - name: Verify sampled results
+        run: python -I examples/summarize_study.py hp-example.csv hp-summary

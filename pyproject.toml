@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "geothermal-hthp-modelling"
-version = "0.1.0"
+version = "0.2.0"
 description = "Geothermal heat recovery and industrial high-temperature heat pump modelling"
 readme = "README.md"
 requires-python = ">=3.12"

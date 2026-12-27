@@ -1,0 +1,223 @@
+{
+  "equipment_feasibility_verified": false,
+  "experimental_validation_claimed": false,
+  "figure_count": 15,
+  "figure_numbers": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "file_count": 30,
+  "files": {
+    "figure_07_pressure_enthalpy_cycle.png": {
+      "bytes": 611829,
+      "format": "png",
+      "height_px": 4440,
+      "sha256": "ab1e347961eb1098b69b5f748becb66da3f15178833abfb74b70143476745f32",
+      "width_px": 6480
+    },
+    "figure_07_pressure_enthalpy_cycle.svg": {
+      "bytes": 119201,
+      "format": "svg",
+      "sha256": "38cf237412195f044195969db1795fda44d8f86438969c470b0e78fe9b169cc3",
+      "xml_elements": 829
+    },
+    "figure_08_temperature_entropy_cycle.png": {
+      "bytes": 581372,
+      "format": "png",
+      "height_px": 4440,
+      "sha256": "1b73062db03ca34d4015d91873eca9a8c3127ed1f971241b3d0e840f139263c9",
+      "width_px": 6480
+    },
+    "figure_08_temperature_entropy_cycle.svg": {
+      "bytes": 116633,
+      "format": "svg",
+      "sha256": "840cb851975623e954c2128aa1afe38dca9d91e04083f3fdfe42f1a279aee0a6",
+      "xml_elements": 770
+    },
+    "figure_09_electrical_cop_map.png": {
+      "bytes": 350597,
+      "format": "png",
+      "height_px": 3960,
+      "sha256": "7b361931ff560be86ad3b9d095d65b8bcc7042ad64408dd0682006a159cd0fa4",
+      "width_px": 5160
+    },
+    "figure_09_electrical_cop_map.svg": {
+      "bytes": 138114,
+      "format": "svg",
+      "sha256": "1743fa55e5806b6539ec8052b0b1f2992b47525533d9475fce58d6d9186031b4",
+      "xml_elements": 988
+    },
+    "figure_10_compressor_discharge_maps.png": {
+      "bytes": 602063,
+      "format": "png",
+      "height_px": 3780,
+      "sha256": "50a95a795c2c923dff838fef03db1496d9bcfc4f118e95779cd8460754f34da8",
+      "width_px": 7320
+    },
+    "figure_10_compressor_discharge_maps.svg": {
+      "bytes": 242817,
+      "format": "svg",
+      "sha256": "47be79590648fd9afece5fc87be68b4c0464e708afacaa48a71fd58a91a7edd2",
+      "xml_elements": 1773
+    },
+    "figure_11_reference_discharge_phase.png": {
+      "bytes": 332478,
+      "format": "png",
+      "height_px": 3960,
+      "sha256": "15c2a5fe3435325c3fece8ae99103bb0ded59baed46312cbbff8564859d12209",
+      "width_px": 5160
+    },
+    "figure_11_reference_discharge_phase.svg": {
+      "bytes": 135242,
+      "format": "svg",
+      "sha256": "dda661cd70dc6ff167fe4e8d392fe949a87d92d8c951a25c801d17c99f28e613",
+      "xml_elements": 991
+    },
+    "figure_12_thermal_coupling_envelope.png": {
+      "bytes": 585306,
+      "format": "png",
+      "height_px": 3900,
+      "sha256": "b46ca66bf69a3ac66c5cd4c57a38738f4021623725e6501829906ea59cb59779",
+      "width_px": 7320
+    },
+    "figure_12_thermal_coupling_envelope.svg": {
+      "bytes": 257747,
+      "format": "svg",
+      "sha256": "fd0790261b6c77b39ce6fd4640cb2d350bfa97c04a895b9434e1b0dd330b9a19",
+      "xml_elements": 1861
+    },
+    "figure_13_oat_sensitivity.png": {
+      "bytes": 1354580,
+      "format": "png",
+      "height_px": 5160,
+      "sha256": "7d3200990811667f7d1ae9c80d4b2eb6f81120c2b4f46fc24f4b0d32c2d4ce55",
+      "width_px": 8520
+    },
+    "figure_13_oat_sensitivity.svg": {
+      "bytes": 184254,
+      "format": "svg",
+      "sha256": "618e42dfa5878cd0aecfa391b2eddc1289f2ddf8188eac2185b0bb421e7f5dfd",
+      "xml_elements": 2011
+    },
+    "figure_14_normalized_local_sensitivity.png": {
+      "bytes": 417320,
+      "format": "png",
+      "height_px": 3660,
+      "sha256": "87cc08824c3605bf29b40f1fcb3452a38ae75cf5b1846beba6fbe1d94a5c9a09",
+      "width_px": 8400
+    },
+    "figure_14_normalized_local_sensitivity.svg": {
+      "bytes": 75750,
+      "format": "svg",
+      "sha256": "f48f9330920ffc18a3d638ab2ad71d0f31cafc216a44687ab049856469b3a5db",
+      "xml_elements": 855
+    },
+    "figure_15_performance_tradeoffs.png": {
+      "bytes": 4707147,
+      "format": "png",
+      "height_px": 5400,
+      "sha256": "ed6fe9acd15b2e01643fdc5c8428e4167bbf0dea1f286754b955075e50f6eba6",
+      "width_px": 7680
+    },
+    "figure_15_performance_tradeoffs.svg": {
+      "bytes": 391784,
+      "format": "svg",
+      "sha256": "30d586566def26e0b2bc7f8cd05fde8b55c51854f728599c65f61ab4828a97d3",
+      "xml_elements": 1549
+    },
+    "figure_16_refrigerant_operating_envelopes.png": {
+      "bytes": 516633,
+      "format": "png",
+      "height_px": 3420,
+      "sha256": "c3bedff666997e7a235b33380e738a95078eb58035c2f68c51f8b3ab06e85f5b",
+      "width_px": 7200
+    },
+    "figure_16_refrigerant_operating_envelopes.svg": {
+      "bytes": 88280,
+      "format": "svg",
+      "sha256": "f66e01a3bfc27ccba962140e65072be239f4cd311b11415ac7f2af1df711273e",
+      "xml_elements": 922
+    },
+    "figure_17_minimum_superheat_maps.png": {
+      "bytes": 585610,
+      "format": "png",
+      "height_px": 3240,
+      "sha256": "7d2271948455ecc5618d80f40838fa55fe6f3dc36387b4dbe867ea9e832c1fd4",
+      "width_px": 7920
+    },
+    "figure_17_minimum_superheat_maps.svg": {
+      "bytes": 335542,
+      "format": "svg",
+      "sha256": "d4064f7e5e2a63b33fce24d116b8e4f69c543b0c6dbaafb588fd6f4554c9445f",
+      "xml_elements": 2314
+    },
+    "figure_18_common_superheat_envelope.png": {
+      "bytes": 879014,
+      "format": "png",
+      "height_px": 3480,
+      "sha256": "6d7fa8693fb0dfb934ec146d1d6650679cdc6b0bf04175fa42bc650f207467dc",
+      "width_px": 7200
+    },
+    "figure_18_common_superheat_envelope.svg": {
+      "bytes": 186278,
+      "format": "svg",
+      "sha256": "43442f3698249e8e4e7176f3327f4f58b0e214e7e6b5958cfdcc126e4fe7e69e",
+      "xml_elements": 1527
+    },
+    "figure_19_matched_electrical_cop.png": {
+      "bytes": 1010094,
+      "format": "png",
+      "height_px": 3480,
+      "sha256": "360da272737584ff693081ceaf7f261e7a6cba714c53b7ca19ea51c83689c657",
+      "width_px": 9000
+    },
+    "figure_19_matched_electrical_cop.svg": {
+      "bytes": 199794,
+      "format": "svg",
+      "sha256": "b0d12caad4b8475248044e9bdc38060230a46b8c80874d68c97688d5e52d1e62",
+      "xml_elements": 1174
+    },
+    "figure_20_comparative_compressor_performance.png": {
+      "bytes": 664166,
+      "format": "png",
+      "height_px": 5400,
+      "sha256": "d57b916f2e3ee507c8aa6146cbc6cc0fae334485ebecf68d5dc62163d87894bf",
+      "width_px": 7200
+    },
+    "figure_20_comparative_compressor_performance.svg": {
+      "bytes": 120568,
+      "format": "svg",
+      "sha256": "07e9a09f808e82cd704bfcef05bb427b23c08c3f476a074c645e5bcec3b03f62",
+      "xml_elements": 1282
+    },
+    "figure_21_multirefrigerant_tradeoffs.png": {
+      "bytes": 4814309,
+      "format": "png",
+      "height_px": 3480,
+      "sha256": "d99d147449af76c059c321df4ca9b4e714c964902c6322662214fd28f1e27a92",
+      "width_px": 9000
+    },
+    "figure_21_multirefrigerant_tradeoffs.svg": {
+      "bytes": 380013,
+      "format": "svg",
+      "sha256": "f76cbc0f9e0ff655c95670588764e83120c3489d3e0a539075909941a94c657b",
+      "xml_elements": 1181
+    }
+  },
+  "full_figure_regeneration_verified": false,
+  "property_model": "CoolProp 8.1.0",
+  "scope": "Reviewed heat-pump research figures. Preliminary thermodynamic screening only."
+}
