@@ -1,5 +1,12 @@
 # Development history
 
+## 0.2.2
+
+- Check the installed package version against the version in `pyproject.toml`
+  during continuous integration. The previous check expected 0.2.0.
+- Retain the electrical COP regression check and its original tolerance.
+- Update the package version, software citation and release badge.
+
 ## 0.2.1
 
 - Added software citation metadata and standardised the author's name.

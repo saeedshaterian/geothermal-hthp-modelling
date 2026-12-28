@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 license = "MIT"
 license-files = ["LICENSE", "LICENSE-DOCUMENTATION"]
 name = "geothermal-hthp-modelling"
-version = "0.2.1"
+version = "0.2.2"
 description = "Geothermal heat recovery and industrial high-temperature heat pump modelling"
 readme = "README.md"
 requires-python = ">=3.12"

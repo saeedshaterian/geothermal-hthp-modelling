@@ -6,7 +6,7 @@ title: "Geothermal Heat Recovery and Industrial High-Temperature Heat Pump Model
 authors:
   - family-names: "ShaterianBidgoli"
     given-names: "Saeed"
-version: "0.2.1"
+version: "0.2.2"
 repository-code: "https://github.com/saeedshaterian/geothermal-hthp-modelling"
 abstract: >-
   This Python software models steady-state vapour-compression heat pumps
