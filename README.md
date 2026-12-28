@@ -5,7 +5,8 @@
 [![Release](docs/badges/release.svg)](https://github.com/saeedshaterian/geothermal-hthp-modelling/releases/latest)
 [![Python](docs/badges/python.svg)](https://www.python.org/)
 [![CoolProp](docs/badges/coolprop.svg)](https://coolprop.org/)
-[![Tests](docs/badges/tests.svg)](https://github.com/saeedshaterian/geothermal-hthp-modelling/tree/v0.2.0/tests)
+[![Tests](docs/badges/tests.svg)](https://github.com/saeedshaterian/geothermal-hthp-modelling/tree/v0.2.2/tests)
+[![DOI](docs/badges/doi.svg)](https://doi.org/10.5281/zenodo.25723552)
 
 
 **Saeed ShaterianBidgoli**
@@ -598,8 +599,17 @@ The development record is maintained in the [project changelog](docs/development
 
 ## How to cite
 
-Please use [CITATION.cff](CITATION.cff) when citing the software.
-For reproducibility, report the version used in your calculations.
+If you use this software in your research, please cite the version
+used in your calculations.
+
+ShaterianBidgoli, S. (2026). *Geothermal Heat Recovery and Industrial
+High-Temperature Heat Pump Modelling* (Version 0.2.2)
+[Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.25723553
+
+- [Archived release v0.2.2](https://doi.org/10.5281/zenodo.25723553)
+- [All software versions](https://doi.org/10.5281/zenodo.25723552)
+- [Machine-readable citation](CITATION.cff)
 
 ## Licence and reuse
 
