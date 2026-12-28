@@ -83,7 +83,7 @@ jobs:
 
       - name: Check installed heat pump model
         run: |
-          python -I -c "from importlib.metadata import version; from geothermal_hthp.heat_pumps.cycle import CycleDesign, solve_cycle; assert version('geothermal-hthp-modelling') == '0.2.0'; assert abs(solve_cycle(CycleDesign())['COP_electric'] - 3.414939032) < 1e-6"
+          python -I -c "import tomllib; from pathlib import Path; from importlib.metadata import version; from geothermal_hthp.heat_pumps.cycle import CycleDesign, solve_cycle; assert version('geothermal-hthp-modelling') == tomllib.loads(Path('pyproject.toml').read_text(encoding='utf-8'))['project']['version']; assert abs(solve_cycle(CycleDesign())['COP_electric'] - 3.414939032) < 1e-6"
 
       - name: Compare refrigerants
         run: python -I examples/compare_refrigerants.py
