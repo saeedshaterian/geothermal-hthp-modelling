@@ -1,16 +1,18 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DOCUMENTATION"]
 name = "geothermal-hthp-modelling"
-version = "0.2.0"
+version = "0.2.1"
 description = "Geothermal heat recovery and industrial high-temperature heat pump modelling"
 readme = "README.md"
 requires-python = ">=3.12"
 
 authors = [
-    {name = "Saeed Shaterian Bidgoli"}
+    {name = "Saeed ShaterianBidgoli"}
 ]
 
 keywords = [

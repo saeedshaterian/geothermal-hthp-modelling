@@ -8,7 +8,7 @@
 [![Tests](docs/badges/tests.svg)](https://github.com/saeedshaterian/geothermal-hthp-modelling/tree/v0.2.0/tests)
 
 
-**Saeed Shaterian Bidgoli**
+**Saeed ShaterianBidgoli**
 
 Petroleum Engineering | Computational Energy Systems Engineering
 
@@ -595,3 +595,17 @@ Numerical regression and software testing establish consistency of the implement
 ## Development history
 
 The development record is maintained in the [project changelog](docs/development/CHANGELOG.md).
+
+## How to cite
+
+Please use [CITATION.cff](CITATION.cff) when citing the software.
+For reproducibility, report the version used in your calculations.
+
+## Licence and reuse
+
+The [MIT License](LICENSE) covers the project's original Python source code
+in `src/`, `scripts/`, `examples/` and `tests/`, including inline code documentation.
+
+Copyright (c) 2026 Saeed ShaterianBidgoli. All rights reserved for the
+original scientific text in this README and `docs/`, and for the original
+figures in `figures/`. See [documentation and figure rights](LICENSE-DOCUMENTATION).

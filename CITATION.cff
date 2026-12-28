@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below. MIT covers the original Python code. See LICENSE-DOCUMENTATION for separate rights in the documentation and figures."
+type: software
+license: MIT
+title: "Geothermal Heat Recovery and Industrial High-Temperature Heat Pump Modelling"
+authors:
+  - family-names: "ShaterianBidgoli"
+    given-names: "Saeed"
+version: "0.2.1"
+repository-code: "https://github.com/saeedshaterian/geothermal-hthp-modelling"
+abstract: >-
+  This Python software models steady-state vapour-compression heat pumps
+  for geothermal heat recovery and industrial heating. It uses CoolProp
+  to calculate refrigerant properties, evaluate compressor discharge
+  phase boundaries and compare three refrigerants at matched operating
+  points that pass thermal screening.
+keywords:
+  - geothermal heat recovery
+  - high-temperature heat pumps
+  - thermodynamics
+  - refrigerant comparison
+  - CoolProp

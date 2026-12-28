@@ -1,0 +1,15 @@
+Scientific documentation and figures
+
+Copyright (c) 2026 Saeed ShaterianBidgoli. All rights reserved.
+
+The MIT License in LICENSE applies to the project's original Python code
+in src/, scripts/, examples/ and tests/, including inline code documentation.
+It excludes this repository's standalone scientific documentation, README
+text, diagrams and figures, including PNG and SVG versions.
+
+For permission to reuse protected material beyond applicable legal
+exceptions and existing permissions, contact the author via
+https://github.com/saeedshaterian.
+
+Third-party material remains subject to its own terms. This notice does
+not claim exclusive rights over facts, scientific methods or ideas.

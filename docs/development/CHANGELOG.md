@@ -1,6 +1,15 @@
 # Development history
 
-## Unreleased - 0.2.0
+## 0.2.1
+
+- Added software citation metadata and standardised the author's name.
+- Licensed the original Python code under MIT and documented separate
+  rights for the scientific documentation and figures.
+- Updated build metadata to use an SPDX licence expression.
+- Added README badges for verification, release and software information.
+- Retained the cycle model, numerical tolerances and runtime dependency pins from 0.2.0.
+
+## 0.2.0 - 2026-12-27
 
 ### Heat pump modelling
 
